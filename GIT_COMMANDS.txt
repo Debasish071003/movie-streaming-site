@@ -1,0 +1,79 @@
+==========================================
+QUICK REFERENCE: Git Commands to Run
+==========================================
+
+1. CONFIGURE GIT (First time only)
+-----------------------------------
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+
+
+2. INITIALIZE AND COMMIT
+-------------------------
+git init
+git add .
+git commit -m "Initial commit: Movie streaming site with booking system"
+
+
+3. CONNECT TO GITHUB
+---------------------
+# First create a repository on GitHub, then:
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git branch -M main
+
+
+4. PUSH TO GITHUB
+-----------------
+git push -u origin main
+
+
+==========================================
+AFTER MAKING CHANGES (Future updates)
+==========================================
+
+git status                                  # Check what changed
+git add .                                   # Stage all changes
+git commit -m "Description of changes"      # Commit with message
+git push                                    # Push to GitHub
+
+
+==========================================
+EXAMPLE WORKFLOW
+==========================================
+
+# Made changes to style.css and script.js
+git status                                  # See what changed
+git add style.css script.js                 # Add specific files
+git commit -m "Update: Improve button styles and fix booking bug"
+git push                                    # Push to GitHub
+
+
+==========================================
+USEFUL COMMANDS
+==========================================
+
+git log --oneline                          # See commit history
+git diff                                   # See what changed
+git branch                                 # List branches
+git remote -v                              # Show remote URL
+git pull origin main                       # Pull latest changes
+
+
+==========================================
+QUICK START (Copy & Paste)
+==========================================
+
+# Navigate to your project folder first, then:
+
+git init
+git add .
+git commit -m "Initial commit: Movie streaming site with booking system"
+git branch -M main
+
+# Now create repository on GitHub, then:
+
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git push -u origin main
+
+# Done! Your code is on GitHub! 🎉
+
